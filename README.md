@@ -1,2 +1,3 @@
 # dlct
-A dulcet DSL for LFEs' Common Test
+
+*A dulcet DSL for LFE's/Erlang's Common Test*
